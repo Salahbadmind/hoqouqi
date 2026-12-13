@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+Allow: /professionals
+Allow: /about
+Allow: /faq
+Allow: /contact
+Allow: /legal/
+
+Disallow: /dashboard
+Disallow: /client/
+Disallow: /professional/
+Disallow: /business/
+Disallow: /admin/
+Disallow: /requests/
+Disallow: /messages/
+Disallow: /documents/
+Disallow: /verification/
+Disallow: /auth

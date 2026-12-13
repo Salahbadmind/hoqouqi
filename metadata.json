@@ -1,0 +1,6 @@
+{
+  "name": "Al-Mizan Legal — Algerian Legal-Tech Platform",
+  "description": "Multilingual Algerian legal-services discovery, verification, appointment scheduling, private messaging, and secure document workspace connecting clients, businesses, lawyers, notaries, and bailiffs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
